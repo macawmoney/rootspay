@@ -1,0 +1,17 @@
+node_modules/
+node_modules/*
+
+.vercel
+.next
+# dependencies
+
+
+# next.js build output
+.next/
+
+# local env
+.env
+.env.*
+
+# fake-git-history temp repo (optional)
+my-history/
